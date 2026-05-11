@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Receipt AI Extractor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Receipt AI Extractor</h1>
+
+    <input type="file" id="receiptInput" accept="image/*" />
+
+    <img id="preview" />
+
+    <button id="extractBtn">Extract Data</button>
+
+    <div class="loading" id="loading">
+      Extracting receipt data...
+    </div>
+
+    <form id="receiptForm">
+
+      <label>Merchant Name</label>
+      <input type="text" id="merchant_name" />
+
+      <label>Date</label>
+      <input type="text" id="date" />
+
+      <label>Total Amount</label>
+      <input type="text" id="total_amount" />
+
+      <label>Currency</label>
+      <input type="text" id="currency" />
+
+      <button type="submit">Submit</button>
+
+    </form>
+
+    <div class="success" id="successMessage">
+      Receipt submitted successfully!
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
